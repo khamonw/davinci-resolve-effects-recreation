@@ -1,0 +1,13 @@
+# build output
+Fusion Settings/
+Thumbnails/
+*.drfx
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# local files and secrets
+.DS_Store
+.env
